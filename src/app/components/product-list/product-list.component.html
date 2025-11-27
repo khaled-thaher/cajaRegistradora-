@@ -1,0 +1,14 @@
+<div class="product-list">
+    <h2>{{title}}</h2>
+    <div class="products">
+        @for (prod of products; track $index) {
+        <div class="product" (click)="onClick(prod)">
+            <img [src]="prod.imagen" alt="">
+            <div class="product-info">
+                <h4>{{prod.nombre}}</h4>
+                <p>{{prod.precio}}</p>
+            </div>
+        </div>
+        }
+    </div>
+</div>

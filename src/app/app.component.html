@@ -1,0 +1,11 @@
+<div class="container">
+    <div class="row">
+        <div class="col-12 col-md-9">
+            <product-list title="Comida" [products]="arrComida" (productSelected)="onProductSelected($event)"></product-list>
+            <product-list title="Bebida" [products]="arrBebida" (productSelected)="onProductSelected($event)"></product-list>
+        </div>
+        <div class="col-12 col-md-3">
+            <comanda [products]="arrComanda"></comanda>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,8 @@
+<h3>TOTAL: {{calcularTotal() | currency:'EUR'}}</h3>
+<ul class="list-group">
+    @for (prod of products; track $index) {
+    <li class="list-group-item" (click)="onClickDelete($index)">
+        {{prod.nombre}} x {{prod.cantidad}} - {{prod.precio * prod.cantidad! | currency:'EUR'}}
+    </li>
+    }
+</ul>

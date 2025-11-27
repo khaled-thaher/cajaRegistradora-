@@ -1,0 +1,48 @@
+.product-list {
+    padding: 30px;
+
+    h2 {
+        margin-bottom: 50px;
+        border-bottom: 2px solid black;
+        padding-bottom: 20px;
+    }
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-around;
+}
+
+.product {
+    width: 250px;
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: .4s;
+    }
+
+    .product-info {
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+        padding: 10px;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.6);
+
+        h4 {
+            font-size: 1.2rem;
+        }
+    }
+}
+
+.product:hover img {
+    transform: scale(1.1) rotate(3deg);
+}
